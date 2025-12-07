@@ -28,7 +28,7 @@ export default function Index() {
               Projeto fictício e sem fins comerciais.
             </Text>
             <Text style={styles.footerText}>
-              Desenvolvido por Aluno. 
+              Desenvolvido por Gabriel Silva.
             </Text>
           </View>
    </View>

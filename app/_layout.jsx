@@ -45,20 +45,21 @@ export default function Layout() {
       <Drawer.Screen 
         name='tasks/index'
         options={{
-          drawerLabel: "Lista de Tarefas",               
-          title: ''                            
+          drawerLabel: "Lista de Tarefas",
+          title: ''
         }}
       />
 
       <Drawer.Screen 
         name='add-task/index'
         options={{
-          drawerLabel: "Adicionar Tarefa",               
-          title: ''                            
+          headerShown: true,           
+          drawerItemStyle: {
+            display: 'none'
+          },
+          title: ''
         }}
       />
-
-      
     
     </Drawer>)
 
